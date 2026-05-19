@@ -1,0 +1,7 @@
+fastapi
+uvicorn 
+sqlalchemy
+passlib[bycrpt=4.0.1]  # because 5.0.0 doesn't supports some functionality of passlib 
+python-jose
+pydantic[email]
+alembic
